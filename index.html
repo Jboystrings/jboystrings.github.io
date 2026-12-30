@@ -5,162 +5,43 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jboystrings | Developer Portfolio</title>
+<meta name="description" content="Joseph Dominion's personal portfolio. Aspiring Full-Stack Developer passionate about technology and digital innovation.">
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #0b1120;
-  color: #f1f5f9;
-  line-height: 1.7;
-}
-
-header {
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #111827;
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #38bdf8;
-}
-
-nav a {
-  color: #e2e8f0;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #38bdf8;
-}
-
-.hero {
-  min-height: 75vh;
-  padding: 100px 8%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 7vw, 65px);
-  line-height: 1.2;
-  margin: 15px 0;
-}
-
-.hero h1 span {
-  color: #38bdf8;
-}
-
-.hero p {
-  color: #cbd5e1;
-  max-width: 600px;
-  margin-bottom: 25px;
-}
-
-.tag {
-  color: #38bdf8;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.btn {
-  display: inline-block;
-  padding: 12px 24px;
-  background: #0284c7;
-  color: white;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: bold;
-  width: fit-content;
-}
-
-.btn:hover {
-  background: #0369a1;
-}
-
-section {
-  padding: 75px 8%;
-}
-
-.section-title {
-  font-size: 32px;
-  margin-bottom: 25px;
-  color: #38bdf8;
-}
-
-.about-text {
-  max-width: 750px;
-  color: #cbd5e1;
-}
-
-.skills, .projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 18px;
-  margin-top: 25px;
-}
-
-.card {
-  background: #172033;
-  padding: 25px;
-  border: 1px solid #26364d;
-  border-radius: 10px;
-}
-
-.card h3 {
-  color: #38bdf8;
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #cbd5e1;
-}
-
-.contact {
-  background: #111827;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #94a3b8;
-  border-top: 1px solid #26364d;
-}
-
-@media (max-width: 600px) {
-  header {
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  nav a {
-    margin: 0 7px;
-  }
-
-  .hero {
-    min-height: 65vh;
-    padding-top: 75px;
-  }
-
-  section {
-    padding: 55px 7%;
-  }
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080e1c;color:#f8fafc;line-height:1.7}
+header{padding:18px 8%;display:flex;justify-content:space-between;align-items:center;background:#101a2d;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:bold;color:#38bdf8}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:17px;font-size:14px}
+nav a:hover{color:#38bdf8}
+.hero{padding:100px 8%;min-height:75vh;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 85% 30%,#12345b 0%,#080e1c 55%)}
+.avatar{width:95px;height:95px;border-radius:50%;background:linear-gradient(135deg,#0284c7,#7c3aed);display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:bold;margin-bottom:25px;border:3px solid #38bdf8}
+.tag{color:#38bdf8;font-weight:bold;letter-spacing:2px;font-size:13px}
+h1{font-size:clamp(40px,8vw,68px);line-height:1.15;margin:15px 0}
+h1 span{color:#38bdf8}
+.hero h2{font-size:23px;color:#cbd5e1;margin-bottom:15px}
+.hero p,.about p{max-width:650px;color:#b8c5d8}
+.btn{display:inline-block;background:#0284c7;color:white;padding:12px 22px;text-decoration:none;border-radius:7px;font-weight:bold;margin:18px 10px 0 0;transition:.3s}
+.btn:hover{background:#0369a1;transform:translateY(-3px)}
+.btn.secondary{background:transparent;border:1px solid #38bdf8;color:#38bdf8}
+section{padding:75px 8%}
+.heading{font-size:32px;color:#38bdf8;margin-bottom:25px}
+.about,.contact{background:#101a2d}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:25px}
+.card{background:#142239;border:1px solid #263c58;padding:24px;border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#38bdf8}
+.card h3{color:#38bdf8;margin-bottom:10px}
+.card p{color:#bdc9da;font-size:14px}
+.small{color:#38bdf8;font-size:13px;margin-bottom:8px}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+footer{text-align:center;padding:25px;color:#94a3b8;border-top:1px solid #26364d;font-size:13px}
+.fade{animation:appear 1s ease}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){
+header{flex-direction:column;gap:12px}
+nav a{margin:0 6px;font-size:12px}
+.hero{padding:75px 7%}
+section{padding:60px 7%}
 }
 </style>
 </head>
@@ -168,122 +49,85 @@ footer {
 <body>
 
 <header>
-  <div class="logo">Jboystrings.</div>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<div class="logo">Jboystrings.</div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
-<section class="hero">
-  <div class="tag">WELCOME TO MY PORTFOLIO</div>
-
-  <h1>Hi, I'm <span>Jboystrings</span></h1>
-
-  <h2>Aspiring Full-Stack Web Developer</h2>
-
-  <p>
-    I'm passionate about technology, creativity and building
-    digital solutions. I'm currently learning web development
-    and working towards becoming a skilled Full-Stack Developer.
-  </p>
-
-  <a href="#projects" class="btn">Explore My Journey</a>
+<section class="hero fade">
+<div class="avatar">JD</div>
+<div class="tag">WELCOME TO MY DIGITAL SPACE</div>
+<h1>Hi, I'm <span>Joseph Dominion</span></h1>
+<h2>Aspiring Full-Stack Web Developer</h2>
+<p>
+I'm passionate about technology, web development and
+digital innovation. I'm currently developing my skills
+and working towards building useful digital solutions.
+</p>
+<a href="#projects" class="btn">Explore My Journey</a>
+<a href="#contact" class="btn secondary">Contact Me</a>
 </section>
 
-<section id="about">
-  <h2 class="section-title">About Me</h2>
-
-  <p class="about-text">
-    My name is Joseph Dominion, also known as Jboystrings.
-    I'm a Physics Education student at the Federal University
-    of Lafia with a growing passion for technology and web
-    development.
-
-    <br><br>
-
-    I'm committed to learning, improving my technical skills
-    and exploring how technology can solve real-world problems.
-    My goal is to become a professional Full-Stack Developer
-    and create useful, innovative digital experiences.
-  </p>
+<section id="about" class="about">
+<h2 class="heading">About Me</h2>
+<p>
+I'm Joseph Dominion, popularly known as Jboystrings.
+I'm a Physics Education student at the Federal University
+of Lafia with a growing passion for technology and web development.
+<br><br>
+I'm committed to continuous learning, problem-solving
+and exploring how technology can improve everyday life.
+My ambition is to become a professional Full-Stack
+Developer and build creative digital solutions.
+</p>
 </section>
 
 <section id="skills">
-  <h2 class="section-title">My Skills & Learning Journey</h2>
-
-  <p class="about-text">
-    Technologies I'm currently learning and developing my
-    knowledge in:
-  </p>
-
-  <div class="skills">
-    <div class="card">
-      <h3>HTML</h3>
-      <p>Learning to structure web pages.</p>
-    </div>
-
-    <div class="card">
-      <h3>CSS</h3>
-      <p>Learning website styling and responsive design.</p>
-    </div>
-
-    <div class="card">
-      <h3>JavaScript</h3>
-      <p>Building my understanding of web interactivity.</p>
-    </div>
-
-    <div class="card">
-      <h3>Git & GitHub</h3>
-      <p>Learning version control and project management.</p>
-    </div>
-  </div>
+<h2 class="heading">My Skills & Learning Journey</h2>
+<p>I'm currently building my foundation in these technologies:</p>
+<div class="cards">
+<div class="card"><h3>HTML</h3><p>Learning to structure modern web pages.</p></div>
+<div class="card"><h3>CSS</h3><p>Learning styling, layouts and responsive design.</p></div>
+<div class="card"><h3>JavaScript</h3><p>Developing my understanding of web interactivity.</p></div>
+<div class="card"><h3>Git & GitHub</h3><p>Learning version control and project management.</p></div>
+</div>
 </section>
 
-<section id="projects">
-  <h2 class="section-title">My Projects</h2>
-
-  <div class="projects">
-    <div class="card">
-      <h3>Personal Portfolio</h3>
-      <p>
-        My first personal website, created to showcase my
-        background, learning journey and development goals.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>More Projects Coming Soon</h3>
-      <p>
-        I'm continuously learning and looking forward to
-        building more creative and useful web applications.
-      </p>
-    </div>
-  </div>
+<section id="projects" class="about">
+<h2 class="heading">My Projects</h2>
+<p>Here are some of the projects I'm working towards building.</p>
+<div class="cards">
+<div class="card">
+<div class="small">PROJECT 01</div>
+<h3>Personal Portfolio</h3>
+<p>My personal website showcasing my background, skills and developer journey.</p>
+<a href="https://github.com/Jboystrings/jboystrings.github.io" class="btn" target="_blank">View Repository</a>
+</div>
+<div class="card">
+<div class="small">UPCOMING PROJECT</div>
+<h3>More Coming Soon</h3>
+<p>I'm learning and preparing to build more practical web applications.</p>
+</div>
+</div>
 </section>
 
-<section id="contact" class="contact">
-  <h2 class="section-title">Let's Connect</h2>
-
-  <p class="about-text">
-    I'm always open to learning, connecting with other
-    developers and exploring new opportunities.
-  </p>
-
-  <br>
-
-  <a class="btn"
-     href="https://github.com/Jboystrings"
-     target="_blank">
-     Visit My GitHub
-  </a>
+<section id="contact">
+<h2 class="heading">Let's Connect</h2>
+<p>Interested in connecting, collaborating or discussing opportunities? Feel free to reach out.</p>
+<div class="contact-links">
+<a class="btn" href="mailto:dominionjoseph2003@gmail.com">Email Me</a>
+<a class="btn" href="https://wa.me/2347046936997" target="_blank">Chat on WhatsApp</a>
+<a class="btn secondary" href="https://github.com/Jboystrings" target="_blank">My GitHub</a>
+</div>
 </section>
 
 <footer>
-  <p>© 2026 Jboystrings. All Rights Reserved.</p>
-  <p>Designed with passion and a love for technology.</p>
+<p>© 2026 Jboystrings. All Rights Reserved.</p>
+<p>Designed with passion by Joseph Dominion.</p>
 </footer>
 
 </body>
